@@ -120,7 +120,7 @@ func mapStoreErr(err error) error {
 	case errors.Is(err, nodestore.ErrDuplicate):
 		return ErrDuplicate
 	case errors.Is(err, nodestore.ErrNotFound):
-		return ErrBadInput
+		return ErrNotFound
 	case errors.Is(err, nodestore.ErrFull):
 		return ErrBadInput
 	case errors.Is(err, nodestore.ErrHasKids):
